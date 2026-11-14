@@ -6,6 +6,7 @@ server=/openai.com/127.0.0.1#5353
 server=/ggpht.com/127.0.0.1#5353
 server=/ytimg.com/127.0.0.1#5353
 server=/doubleclick.net/127.0.0.1#5353
+server=/google.com/127.0.0.1#5353
 server=/gemini.google.com/127.0.0.1#5353
 server=/play.google.com/127.0.0.1#5353
 server=/news.google.com/127.0.0.1#5353
